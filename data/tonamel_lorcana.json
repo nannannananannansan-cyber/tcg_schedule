@@ -1,28 +1,8 @@
 {
   "source": "tonamel",
   "game": "lorcana",
-  "updated_at": "2026-12-04T05:28:26.943433+09:00",
+  "updated_at": "2026-12-05T11:19:51.527703+09:00",
   "events": [
-    {
-      "id": "tonamel-2BJ25",
-      "game": "lorcana",
-      "source": "tonamel",
-      "event_name": "【12/4】スペシャルトーナメント【ドラゴンスター日本橋3号店】",
-      "date": "2026-12-04",
-      "start_time": "14:30",
-      "end_time": "",
-      "shop_name": "ドラゴンスター日本橋３号店",
-      "prefecture": "大阪府",
-      "address": "大阪府 大阪市浪速区敷津東２丁目１−５",
-      "capacity": 64,
-      "entrant_count": 3,
-      "entry_fee": null,
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source_url": "https://tonamel.com/competition/2BJ25"
-    },
     {
       "id": "tonamel-BzVYk",
       "game": "lorcana",
@@ -35,7 +15,7 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階",
       "capacity": 128,
-      "entrant_count": 76,
+      "entrant_count": 75,
       "entry_fee": "2000円",
       "regulation": null,
       "distance": null,
