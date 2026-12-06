@@ -1,7 +1,7 @@
 {
   "source": "tonamel",
   "game": "lorcana",
-  "updated_at": "2026-12-05T11:19:51.527703+09:00",
+  "updated_at": "2026-12-06T10:32:32.839287+09:00",
   "events": [
     {
       "id": "tonamel-BzVYk",
@@ -35,11 +35,11 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
       "capacity": 42,
-      "entrant_count": 42,
+      "entrant_count": 41,
       "entry_fee": "6000円",
       "regulation": null,
       "distance": null,
-      "full": true,
+      "full": false,
       "cancelled": false,
       "source_url": "https://tonamel.com/competition/dgSCo"
     },
@@ -55,7 +55,7 @@
       "prefecture": "大阪府",
       "address": "大阪市中央区島之内2-12-31",
       "capacity": 64,
-      "entrant_count": 25,
+      "entrant_count": 26,
       "entry_fee": "1500円",
       "regulation": null,
       "distance": null,

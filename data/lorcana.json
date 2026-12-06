@@ -1,76 +1,8 @@
 {
-  "updated_at": "2026-12-05T02:19:46.566536+00:00",
+  "updated_at": "2026-12-06T01:32:27.808254+00:00",
   "events": [
     {
-      "id": "lorcana-2026-12-05-0",
-      "game": "lorcana",
-      "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
-      "date": "2026-12-05",
-      "start_time": "13:00",
-      "end_time": null,
-      "shop_name": "カードショップフロンティア天六店",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市都島区都島本通1-1-1 B1F2エイトアールビルディング地下一階",
-      "capacity": 8,
-      "entry_fee": "2700円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false
-    },
-    {
-      "id": "lorcana-2026-12-05-1",
-      "game": "lorcana",
-      "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
-      "date": "2026-12-05",
-      "start_time": "14:00",
-      "end_time": null,
-      "shop_name": "カードショップ黄鶏屋",
-      "prefecture": "大阪府",
-      "address": "大阪府堺市堺区三国ヶ丘御幸通18-7法業第八堺東ビル2F",
-      "capacity": 18,
-      "entry_fee": "2700円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false
-    },
-    {
-      "id": "lorcana-2026-12-05-2",
-      "game": "lorcana",
-      "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
-      "date": "2026-12-05",
-      "start_time": "18:00",
-      "end_time": null,
-      "shop_name": "トレカチャンス日本橋店",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市浪速区日本橋3丁目6-20西政ビル2階",
-      "capacity": 16,
-      "entry_fee": "ハイペリアシティ3パック購入",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false
-    },
-    {
-      "id": "lorcana-2026-12-05-3",
-      "game": "lorcana",
-      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
-      "date": "2026-12-05",
-      "start_time": "18:30",
-      "end_time": null,
-      "shop_name": "トレカショップ竜のしっぽ 梅田NU茶屋町店",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市北区茶屋町10番12号NU茶屋町4F",
-      "capacity": 8,
-      "entry_fee": "無料",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false
-    },
-    {
-      "id": "lorcana-2026-12-06-4",
+      "id": "lorcana-2026-12-06-0",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -87,7 +19,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-5",
+      "id": "lorcana-2026-12-06-1",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -104,7 +36,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-6",
+      "id": "lorcana-2026-12-06-2",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -121,7 +53,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-7",
+      "id": "lorcana-2026-12-06-3",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -138,7 +70,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-8",
+      "id": "lorcana-2026-12-06-4",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -155,7 +87,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-9",
+      "id": "lorcana-2026-12-06-5",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -172,7 +104,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-10",
+      "id": "lorcana-2026-12-06-6",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -189,7 +121,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-11",
+      "id": "lorcana-2026-12-06-7",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -206,7 +138,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-12",
+      "id": "lorcana-2026-12-06-8",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -223,7 +155,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-13",
+      "id": "lorcana-2026-12-06-9",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -240,7 +172,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-14",
+      "id": "lorcana-2026-12-06-10",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -257,7 +189,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-15",
+      "id": "lorcana-2026-12-06-11",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -274,7 +206,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-06-16",
+      "id": "lorcana-2026-12-06-12",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-06",
@@ -291,7 +223,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-07-17",
+      "id": "lorcana-2026-12-07-13",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-07",
@@ -308,7 +240,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-07-18",
+      "id": "lorcana-2026-12-07-14",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-07",
@@ -325,7 +257,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-07-19",
+      "id": "lorcana-2026-12-07-15",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-07",
@@ -342,7 +274,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-08-20",
+      "id": "lorcana-2026-12-08-16",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-08",
@@ -359,7 +291,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-08-21",
+      "id": "lorcana-2026-12-08-17",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-08",
@@ -376,7 +308,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-08-22",
+      "id": "lorcana-2026-12-08-18",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-08",
@@ -393,7 +325,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-08-23",
+      "id": "lorcana-2026-12-08-19",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-08",
@@ -410,7 +342,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-08-24",
+      "id": "lorcana-2026-12-08-20",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-08",
@@ -427,7 +359,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-09-25",
+      "id": "lorcana-2026-12-09-21",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-09",
@@ -444,7 +376,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-09-26",
+      "id": "lorcana-2026-12-09-22",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-09",
@@ -461,7 +393,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-10-27",
+      "id": "lorcana-2026-12-10-23",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-10",
@@ -478,7 +410,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-10-28",
+      "id": "lorcana-2026-12-10-24",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-10",
@@ -495,7 +427,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-10-29",
+      "id": "lorcana-2026-12-10-25",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-10",
@@ -512,7 +444,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-10-30",
+      "id": "lorcana-2026-12-10-26",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-10",
@@ -529,7 +461,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-31",
+      "id": "lorcana-2026-12-11-27",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -546,7 +478,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-32",
+      "id": "lorcana-2026-12-11-28",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -563,7 +495,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-33",
+      "id": "lorcana-2026-12-11-29",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -580,7 +512,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-34",
+      "id": "lorcana-2026-12-11-30",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -597,7 +529,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-35",
+      "id": "lorcana-2026-12-11-31",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -614,7 +546,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-36",
+      "id": "lorcana-2026-12-11-32",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -631,7 +563,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-37",
+      "id": "lorcana-2026-12-11-33",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -648,7 +580,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-38",
+      "id": "lorcana-2026-12-11-34",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -665,7 +597,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-11-39",
+      "id": "lorcana-2026-12-11-35",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-11",
@@ -682,7 +614,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-12-40",
+      "id": "lorcana-2026-12-12-36",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-12",
@@ -699,7 +631,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-12-41",
+      "id": "lorcana-2026-12-12-37",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-12",
@@ -716,7 +648,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-42",
+      "id": "lorcana-2026-12-13-38",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -733,7 +665,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-43",
+      "id": "lorcana-2026-12-13-39",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -750,7 +682,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-44",
+      "id": "lorcana-2026-12-13-40",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -767,7 +699,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-45",
+      "id": "lorcana-2026-12-13-41",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -784,7 +716,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-46",
+      "id": "lorcana-2026-12-13-42",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -801,7 +733,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-47",
+      "id": "lorcana-2026-12-13-43",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -818,7 +750,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-48",
+      "id": "lorcana-2026-12-13-44",
       "game": "lorcana",
       "event_name": "8パックシールド戦（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -835,7 +767,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-13-49",
+      "id": "lorcana-2026-12-13-45",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-13",
@@ -852,7 +784,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-14-50",
+      "id": "lorcana-2026-12-14-46",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-14",
@@ -869,7 +801,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-14-51",
+      "id": "lorcana-2026-12-14-47",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-14",
@@ -886,7 +818,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-14-52",
+      "id": "lorcana-2026-12-14-48",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-14",
@@ -903,7 +835,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-15-53",
+      "id": "lorcana-2026-12-15-49",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-15",
@@ -920,7 +852,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-15-54",
+      "id": "lorcana-2026-12-15-50",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-15",
@@ -937,7 +869,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-15-55",
+      "id": "lorcana-2026-12-15-51",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-15",
@@ -954,7 +886,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-16-56",
+      "id": "lorcana-2026-12-16-52",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-16",
@@ -971,7 +903,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-16-57",
+      "id": "lorcana-2026-12-16-53",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-16",
@@ -988,7 +920,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-17-58",
+      "id": "lorcana-2026-12-17-54",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-17",
@@ -1005,7 +937,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-17-59",
+      "id": "lorcana-2026-12-17-55",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-17",
@@ -1022,7 +954,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-60",
+      "id": "lorcana-2026-12-18-56",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1039,7 +971,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-61",
+      "id": "lorcana-2026-12-18-57",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1056,7 +988,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-62",
+      "id": "lorcana-2026-12-18-58",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1073,7 +1005,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-63",
+      "id": "lorcana-2026-12-18-59",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1090,7 +1022,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-64",
+      "id": "lorcana-2026-12-18-60",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1107,7 +1039,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-65",
+      "id": "lorcana-2026-12-18-61",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1124,7 +1056,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-18-66",
+      "id": "lorcana-2026-12-18-62",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-18",
@@ -1141,7 +1073,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-19-67",
+      "id": "lorcana-2026-12-19-63",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-19",
@@ -1158,7 +1090,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-19-68",
+      "id": "lorcana-2026-12-19-64",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-19",
@@ -1175,7 +1107,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-19-69",
+      "id": "lorcana-2026-12-19-65",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-19",
@@ -1192,7 +1124,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-20-70",
+      "id": "lorcana-2026-12-20-66",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-20",
@@ -1209,7 +1141,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-20-71",
+      "id": "lorcana-2026-12-20-67",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-20",
@@ -1226,7 +1158,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-20-72",
+      "id": "lorcana-2026-12-20-68",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-20",
@@ -1243,7 +1175,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-20-73",
+      "id": "lorcana-2026-12-20-69",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-20",
@@ -1260,7 +1192,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-20-74",
+      "id": "lorcana-2026-12-20-70",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-20",
@@ -1277,7 +1209,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-21-75",
+      "id": "lorcana-2026-12-21-71",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-21",
@@ -1294,7 +1226,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-22-76",
+      "id": "lorcana-2026-12-22-72",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-22",
@@ -1311,7 +1243,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-22-77",
+      "id": "lorcana-2026-12-22-73",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-22",
@@ -1328,7 +1260,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-23-78",
+      "id": "lorcana-2026-12-23-74",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-23",
@@ -1345,7 +1277,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-23-79",
+      "id": "lorcana-2026-12-23-75",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-23",
@@ -1362,7 +1294,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-24-80",
+      "id": "lorcana-2026-12-24-76",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -1379,7 +1311,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-24-81",
+      "id": "lorcana-2026-12-24-77",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -1396,7 +1328,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-24-82",
+      "id": "lorcana-2026-12-24-78",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -1413,7 +1345,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-24-83",
+      "id": "lorcana-2026-12-24-79",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -1430,7 +1362,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-25-84",
+      "id": "lorcana-2026-12-25-80",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -1447,7 +1379,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-25-85",
+      "id": "lorcana-2026-12-25-81",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -1464,7 +1396,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-25-86",
+      "id": "lorcana-2026-12-25-82",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -1481,7 +1413,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-25-87",
+      "id": "lorcana-2026-12-25-83",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -1498,7 +1430,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-25-88",
+      "id": "lorcana-2026-12-25-84",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -1515,7 +1447,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-26-89",
+      "id": "lorcana-2026-12-26-85",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-26",
@@ -1532,7 +1464,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-26-90",
+      "id": "lorcana-2026-12-26-86",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-26",
@@ -1549,7 +1481,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-26-91",
+      "id": "lorcana-2026-12-26-87",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-26",
@@ -1566,7 +1498,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-27-92",
+      "id": "lorcana-2026-12-27-88",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -1583,7 +1515,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-27-93",
+      "id": "lorcana-2026-12-27-89",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -1600,7 +1532,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-27-94",
+      "id": "lorcana-2026-12-27-90",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -1617,7 +1549,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-27-95",
+      "id": "lorcana-2026-12-27-91",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -1634,7 +1566,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-28-96",
+      "id": "lorcana-2026-12-28-92",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-28",
@@ -1651,7 +1583,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-28-97",
+      "id": "lorcana-2026-12-28-93",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-28",
@@ -1668,7 +1600,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-29-98",
+      "id": "lorcana-2026-12-29-94",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -1685,7 +1617,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-29-99",
+      "id": "lorcana-2026-12-29-95",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -1702,7 +1634,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-29-100",
+      "id": "lorcana-2026-12-29-96",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -1719,7 +1651,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2026-12-30-101",
+      "id": "lorcana-2026-12-30-97",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-30",
@@ -1736,7 +1668,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2027-01-01-102",
+      "id": "lorcana-2027-01-01-98",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2027-01-01",
@@ -1753,7 +1685,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2027-01-02-103",
+      "id": "lorcana-2027-01-02-99",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-02",
@@ -1770,7 +1702,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2027-01-03-104",
+      "id": "lorcana-2027-01-03-100",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-03",
@@ -1787,7 +1719,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2027-01-04-105",
+      "id": "lorcana-2027-01-04-101",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-04",
@@ -1804,7 +1736,7 @@
       "cancelled": false
     },
     {
-      "id": "lorcana-2027-01-04-106",
+      "id": "lorcana-2027-01-04-102",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-04",
@@ -1815,6 +1747,23 @@
       "address": "大阪府富田林市須賀2-19-11-2F",
       "capacity": 8,
       "entry_fee": "500円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false
+    },
+    {
+      "id": "lorcana-2027-01-06-103",
+      "game": "lorcana",
+      "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
+      "date": "2027-01-06",
+      "start_time": "14:00",
+      "end_time": null,
+      "shop_name": "S CARD OASIS 鳳店",
+      "prefecture": "大阪府",
+      "address": "大阪府堺市西区鳳南町3丁199-12アリオ鳳3F",
+      "capacity": 16,
+      "entry_fee": "1000円",
       "regulation": null,
       "distance": null,
       "full": false,
