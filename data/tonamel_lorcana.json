@@ -1,28 +1,8 @@
 {
   "source": "tonamel",
   "game": "lorcana",
-  "updated_at": "2026-12-12T19:27:28.147306+09:00",
+  "updated_at": "2026-12-13T17:25:19.548448+09:00",
   "events": [
-    {
-      "id": "tonamel-BzVYk",
-      "game": "lorcana",
-      "source": "tonamel",
-      "event_name": "ぺこーず✕ゆーとぴあーず【ジーピーオーサカ】",
-      "date": "2026-12-12",
-      "start_time": "12:00",
-      "end_time": "",
-      "shop_name": "竜のしっぽ布施店",
-      "prefecture": "大阪府",
-      "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階",
-      "capacity": 128,
-      "entrant_count": 82,
-      "entry_fee": "2000円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source_url": "https://tonamel.com/competition/BzVYk"
-    },
     {
       "id": "tonamel-dgSCo",
       "game": "lorcana",
@@ -35,13 +15,33 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
       "capacity": 42,
-      "entrant_count": 39,
+      "entrant_count": 38,
       "entry_fee": "6000円",
       "regulation": null,
       "distance": null,
       "full": false,
       "cancelled": false,
       "source_url": "https://tonamel.com/competition/dgSCo"
+    },
+    {
+      "id": "tonamel-97gz0",
+      "game": "lorcana",
+      "source": "tonamel",
+      "event_name": "サンアローズカフェ　ロルカナSAC",
+      "date": "2026-12-13",
+      "start_time": "20:00",
+      "end_time": "",
+      "shop_name": "サンアローズカフェ",
+      "prefecture": "大阪府",
+      "address": "大阪府枚方市川原町4-9-104",
+      "capacity": 12,
+      "entrant_count": 0,
+      "entry_fee": "500円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source_url": "https://tonamel.com/competition/97gz0"
     },
     {
       "id": "tonamel-H6Wpg",
@@ -62,6 +62,26 @@
       "full": false,
       "cancelled": false,
       "source_url": "https://tonamel.com/competition/H6Wpg"
+    },
+    {
+      "id": "tonamel-PoFj1",
+      "game": "lorcana",
+      "source": "tonamel",
+      "event_name": "【竜のしっぽ布施店】ディズニーロルカナ あけおめしっぽ杯~インク公開戦~",
+      "date": "2027-01-09",
+      "start_time": "12:15",
+      "end_time": "",
+      "shop_name": "竜のしっぽ布施店",
+      "prefecture": "大阪府",
+      "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
+      "capacity": 128,
+      "entrant_count": 2,
+      "entry_fee": "1500円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source_url": "https://tonamel.com/competition/PoFj1"
     }
   ]
 }
