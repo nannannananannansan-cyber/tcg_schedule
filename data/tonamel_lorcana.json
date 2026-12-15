@@ -1,7 +1,7 @@
 {
   "source": "tonamel",
   "game": "lorcana",
-  "updated_at": "2026-12-14T17:56:15.229109+09:00",
+  "updated_at": "2026-12-15T23:56:04.950005+09:00",
   "events": [
     {
       "id": "tonamel-H6Wpg",
@@ -35,7 +35,7 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
       "capacity": 128,
-      "entrant_count": 7,
+      "entrant_count": 10,
       "entry_fee": "1500円",
       "regulation": null,
       "distance": null,
