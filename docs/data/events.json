@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T23:12:05.720434+00:00",
-  "event_count": 2496,
+  "updated_at": "2026-12-22T01:59:49.509870+00:00",
+  "event_count": 2493,
   "events": [
     {
       "id": "pokemon-1941121",
@@ -43323,60 +43323,6 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-20-0",
-      "game": "lorcana",
-      "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
-      "date": "2026-12-20",
-      "start_time": "13:00",
-      "end_time": null,
-      "shop_name": "BLACK FROG",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市浪速区日本橋4丁目9-22リファインビル　5F",
-      "capacity": 20,
-      "entry_fee": "1000円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
-      "id": "lorcana-2026-12-20-1",
-      "game": "lorcana",
-      "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
-      "date": "2026-12-20",
-      "start_time": "14:00",
-      "end_time": null,
-      "shop_name": "カードショップふらっと",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市北区中津1-2-21共栄ファイブビル601",
-      "capacity": 16,
-      "entry_fee": "500円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
-      "id": "lorcana-2026-12-20-2",
-      "game": "lorcana",
-      "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
-      "date": "2026-12-20",
-      "start_time": "15:00",
-      "end_time": null,
-      "shop_name": "カードショップフロンティア天六店",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市都島区都島本通1-1-1 B1F2エイトアールビルディング地下一階",
-      "capacity": 16,
-      "entry_fee": "1000円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
       "id": "pokemon-1993889",
       "game": "pokemon",
       "event_name": "ポケモンカードゲーム教室 in ポケモンカードプレイスポット（事前予約枠分・小学生以下）",
@@ -43453,42 +43399,6 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-20-3",
-      "game": "lorcana",
-      "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
-      "date": "2026-12-20",
-      "start_time": "18:00",
-      "end_time": null,
-      "shop_name": "トレカboon",
-      "prefecture": "大阪府",
-      "address": "大阪府東大阪市小若江4-12-18小若江4丁目ビル3階",
-      "capacity": 32,
-      "entry_fee": "1000円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
-      "id": "lorcana-2026-12-20-4",
-      "game": "lorcana",
-      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
-      "date": "2026-12-20",
-      "start_time": "19:00",
-      "end_time": null,
-      "shop_name": "BLACK FROG",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市浪速区日本橋4丁目9-22リファインビル　5F",
-      "capacity": 8,
-      "entry_fee": "300円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
       "id": "pokemon-2004020",
       "game": "pokemon",
       "event_name": "シティリーグ2027 シーズン2 オープンリーグ",
@@ -43506,26 +43416,6 @@
       "cancelled": false,
       "source_url": "https://players.pokemon-card.com/event/detail/1170483/1/18876/20261221/2004020",
       "source": "official"
-    },
-    {
-      "id": "tonamel-mcIZa",
-      "game": "pokemon",
-      "source": "tonamel",
-      "event_name": "ハレツー100円デイリー",
-      "date": "2026-12-21",
-      "start_time": "13:00",
-      "end_time": "",
-      "shop_name": "晴れる屋２　なんば店",
-      "prefecture": "大阪府",
-      "address": "大阪市中央区難波千日前7番10号 COCONAMBA 5階",
-      "capacity": 76,
-      "entrant_count": 0,
-      "entry_fee": null,
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source_url": "https://tonamel.com/competition/mcIZa"
     },
     {
       "id": "pokemon-2019431",
@@ -43566,64 +43456,6 @@
       "source": "official"
     },
     {
-      "id": "tonamel-ZWACe",
-      "game": "pokemon",
-      "source": "tonamel",
-      "event_name": "ふらっとポケカ交流会",
-      "date": "2026-12-21",
-      "start_time": "19:00",
-      "end_time": "",
-      "shop_name": "晴れる屋２　なんば店",
-      "prefecture": "大阪府",
-      "address": "大阪市中央区難波千日前7番10号 COCONAMBA 5階",
-      "capacity": 76,
-      "entrant_count": 0,
-      "entry_fee": null,
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source_url": "https://tonamel.com/competition/ZWACe"
-    },
-    {
-      "id": "tonamel-Mjcj1",
-      "game": "pokemon",
-      "source": "tonamel",
-      "event_name": "ジムバトル(19:30〜回)",
-      "date": "2026-12-21",
-      "start_time": "19:30",
-      "end_time": "",
-      "shop_name": "トレカ専門店ポップタウン",
-      "prefecture": "大阪府",
-      "address": "大阪府大阪市浪速区日本橋4−9−22リファインビル4階",
-      "capacity": 24,
-      "entrant_count": 0,
-      "entry_fee": "300円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source_url": "https://tonamel.com/competition/Mjcj1"
-    },
-    {
-      "id": "lorcana-2026-12-21-5",
-      "game": "lorcana",
-      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
-      "date": "2026-12-21",
-      "start_time": "21:30",
-      "end_time": null,
-      "shop_name": "多目的カフェ＆バー「花唐草」",
-      "prefecture": "大阪府",
-      "address": "大阪府富田林市須賀2-19-11-2F",
-      "capacity": 8,
-      "entry_fee": "500円",
-      "regulation": null,
-      "distance": null,
-      "full": false,
-      "cancelled": false,
-      "source": "official"
-    },
-    {
       "id": "pokemon-2004288",
       "game": "pokemon",
       "event_name": "シティリーグ2027 シーズン2 オープンリーグ",
@@ -43643,7 +43475,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-22-6",
+      "id": "lorcana-2026-12-22-0",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-22",
@@ -43758,7 +43590,7 @@
       "source_url": "https://tonamel.com/competition/f1Jxp"
     },
     {
-      "id": "lorcana-2026-12-22-7",
+      "id": "lorcana-2026-12-22-1",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-22",
@@ -43826,7 +43658,7 @@
       "prefecture": "大阪府",
       "address": "大阪府大阪市中央区西心斎橋2-10-24 ",
       "capacity": 100,
-      "entrant_count": 35,
+      "entrant_count": 39,
       "entry_fee": "1000円",
       "regulation": null,
       "distance": null,
@@ -43913,7 +43745,7 @@
       "source_url": "https://tonamel.com/competition/AdaFZ"
     },
     {
-      "id": "lorcana-2026-12-23-8",
+      "id": "lorcana-2026-12-23-2",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-23",
@@ -43931,7 +43763,27 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-23-9",
+      "id": "tonamel-i12eE",
+      "game": "pokemon",
+      "source": "tonamel",
+      "event_name": "ジムバトル(19:30〜回)",
+      "date": "2026-12-23",
+      "start_time": "19:30",
+      "end_time": "",
+      "shop_name": "トレカ専門店ポップタウン",
+      "prefecture": "大阪府",
+      "address": "大阪府大阪市浪速区日本橋4−9−22リファインビル4階",
+      "capacity": 24,
+      "entrant_count": 0,
+      "entry_fee": "300円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source_url": "https://tonamel.com/competition/i12eE"
+    },
+    {
+      "id": "lorcana-2026-12-23-3",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-23",
@@ -44046,7 +43898,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-24-10",
+      "id": "lorcana-2026-12-24-4",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -44104,7 +43956,7 @@
       "source_url": "https://tonamel.com/competition/s5ubV"
     },
     {
-      "id": "lorcana-2026-12-24-11",
+      "id": "lorcana-2026-12-24-5",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -44122,7 +43974,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-24-12",
+      "id": "lorcana-2026-12-24-6",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -44160,7 +44012,7 @@
       "source_url": "https://tonamel.com/competition/xcS6J"
     },
     {
-      "id": "lorcana-2026-12-24-13",
+      "id": "lorcana-2026-12-24-7",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-24",
@@ -44189,7 +44041,7 @@
       "prefecture": "大阪府",
       "address": "大阪府八尾市光町2丁目3アリオ八尾1F",
       "capacity": 64,
-      "entrant_count": 9,
+      "entrant_count": 10,
       "entry_fee": "200円",
       "regulation": null,
       "distance": null,
@@ -44296,7 +44148,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-25-14",
+      "id": "lorcana-2026-12-25-8",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -44334,7 +44186,7 @@
       "source_url": "https://tonamel.com/competition/jTt8j"
     },
     {
-      "id": "lorcana-2026-12-25-17",
+      "id": "lorcana-2026-12-25-11",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -44352,7 +44204,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-25-15",
+      "id": "lorcana-2026-12-25-9",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -44370,7 +44222,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-25-16",
+      "id": "lorcana-2026-12-25-10",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -44388,7 +44240,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-25-18",
+      "id": "lorcana-2026-12-25-12",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-25",
@@ -44417,7 +44269,7 @@
       "prefecture": "大阪府",
       "address": "大阪府高槻市天神町１丁目1−10 2F",
       "capacity": 156,
-      "entrant_count": 176,
+      "entrant_count": 173,
       "entry_fee": "2200円",
       "regulation": null,
       "distance": null,
@@ -44611,7 +44463,7 @@
       "prefecture": "大阪府",
       "address": "大阪府高槻市天神町１丁目1−10 2F",
       "capacity": 156,
-      "entrant_count": 117,
+      "entrant_count": 112,
       "entry_fee": "2200円",
       "regulation": null,
       "distance": null,
@@ -44631,7 +44483,7 @@
       "prefecture": "大阪府",
       "address": "〒556-0011 大阪府大阪市浪速区難波中２丁目４−８ アインエステートビル ５F",
       "capacity": 16,
-      "entrant_count": 44,
+      "entrant_count": 45,
       "entry_fee": null,
       "regulation": null,
       "distance": null,
@@ -44698,7 +44550,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-26-19",
+      "id": "lorcana-2026-12-26-13",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-26",
@@ -44825,7 +44677,7 @@
       "prefecture": "大阪府",
       "address": "〒556-0023 大阪府大阪市浪速区稲荷２丁目４−３",
       "capacity": 128,
-      "entrant_count": 126,
+      "entrant_count": 123,
       "entry_fee": "2000円",
       "regulation": null,
       "distance": null,
@@ -44872,7 +44724,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-27-20",
+      "id": "lorcana-2026-12-27-14",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -44901,7 +44753,7 @@
       "prefecture": "大阪府",
       "address": "大阪市中央区島之内2-12-31",
       "capacity": 64,
-      "entrant_count": 43,
+      "entrant_count": 45,
       "entry_fee": "1500円",
       "regulation": null,
       "distance": null,
@@ -44921,7 +44773,7 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂1丁目2‐1",
       "capacity": 42,
-      "entrant_count": 45,
+      "entrant_count": 46,
       "entry_fee": "6000円",
       "regulation": null,
       "distance": null,
@@ -44930,7 +44782,7 @@
       "source_url": "https://tonamel.com/competition/qix84"
     },
     {
-      "id": "lorcana-2026-12-27-22",
+      "id": "lorcana-2026-12-27-16",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -44948,7 +44800,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-27-21",
+      "id": "lorcana-2026-12-27-15",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -44997,7 +44849,7 @@
       "prefecture": "大阪府",
       "address": "大阪府茨木市駅前１丁目３番９号　生田ビル３０１号",
       "capacity": 32,
-      "entrant_count": 36,
+      "entrant_count": 37,
       "entry_fee": "800円",
       "regulation": null,
       "distance": null,
@@ -45064,7 +44916,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-27-23",
+      "id": "lorcana-2026-12-27-17",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-27",
@@ -45113,7 +44965,7 @@
       "prefecture": "大阪府",
       "address": "大阪府大阪市浪速区日本橋4−9−22リファインビル4階",
       "capacity": 24,
-      "entrant_count": 12,
+      "entrant_count": 19,
       "entry_fee": "2500円",
       "regulation": null,
       "distance": null,
@@ -45180,7 +45032,7 @@
       "source_url": "https://tonamel.com/competition/PFlNj"
     },
     {
-      "id": "lorcana-2026-12-28-24",
+      "id": "lorcana-2026-12-28-18",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-28",
@@ -45276,7 +45128,7 @@
       "source_url": "https://tonamel.com/competition/d2ohp"
     },
     {
-      "id": "lorcana-2026-12-28-25",
+      "id": "lorcana-2026-12-28-19",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2026-12-28",
@@ -45314,7 +45166,7 @@
       "source_url": "https://tonamel.com/competition/4bPKn"
     },
     {
-      "id": "lorcana-2026-12-29-26",
+      "id": "lorcana-2026-12-29-20",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -45410,7 +45262,7 @@
       "source_url": "https://tonamel.com/competition/RbnSz"
     },
     {
-      "id": "lorcana-2026-12-29-27",
+      "id": "lorcana-2026-12-29-21",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -45428,7 +45280,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2026-12-29-28",
+      "id": "lorcana-2026-12-29-22",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2026-12-29",
@@ -45477,7 +45329,7 @@
       "prefecture": "大阪府",
       "address": "大阪市中央区難波千日前13-13　なんばKHビル",
       "capacity": 96,
-      "entrant_count": 30,
+      "entrant_count": 33,
       "entry_fee": "500円",
       "regulation": null,
       "distance": null,
@@ -45497,7 +45349,7 @@
       "prefecture": "大阪府",
       "address": "大阪府高槻市天神町1丁目1-10-2F",
       "capacity": 120,
-      "entrant_count": 145,
+      "entrant_count": 151,
       "entry_fee": "1000円",
       "regulation": null,
       "distance": null,
@@ -45603,7 +45455,7 @@
       "source_url": "https://tonamel.com/competition/NTho9"
     },
     {
-      "id": "lorcana-2026-12-30-29",
+      "id": "lorcana-2026-12-30-23",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2026-12-30",
@@ -45681,7 +45533,7 @@
       "source_url": "https://tonamel.com/competition/JJzLa"
     },
     {
-      "id": "lorcana-2027-01-01-30",
+      "id": "lorcana-2027-01-01-24",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2027-01-01",
@@ -45710,7 +45562,7 @@
       "prefecture": "大阪府",
       "address": "大阪市中央区難波千日前7番10号 COCONAMBA 5階",
       "capacity": 38,
-      "entrant_count": 11,
+      "entrant_count": 13,
       "entry_fee": null,
       "regulation": null,
       "distance": null,
@@ -45719,7 +45571,7 @@
       "source_url": "https://tonamel.com/competition/kWscE"
     },
     {
-      "id": "lorcana-2027-01-02-31",
+      "id": "lorcana-2027-01-02-25",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-02",
@@ -45737,7 +45589,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-03-32",
+      "id": "lorcana-2027-01-03-26",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-03",
@@ -45785,7 +45637,7 @@
       "prefecture": "大阪府",
       "address": "大阪府堺市美原区黒山22-1 ららぽーと堺 2F",
       "capacity": 32,
-      "entrant_count": 1,
+      "entrant_count": 2,
       "entry_fee": null,
       "regulation": null,
       "distance": null,
@@ -45854,7 +45706,7 @@
       "source_url": "https://tonamel.com/competition/lCetQ"
     },
     {
-      "id": "lorcana-2027-01-04-33",
+      "id": "lorcana-2027-01-04-27",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-04",
@@ -45872,7 +45724,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-04-34",
+      "id": "lorcana-2027-01-04-28",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-04",
@@ -45968,7 +45820,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-06-35",
+      "id": "lorcana-2027-01-06-29",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-06",
@@ -46005,7 +45857,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-07-36",
+      "id": "lorcana-2027-01-07-30",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-07",
@@ -46023,7 +45875,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-08-37",
+      "id": "lorcana-2027-01-08-31",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-08",
@@ -46041,7 +45893,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-08-38",
+      "id": "lorcana-2027-01-08-32",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-08",
@@ -46059,7 +45911,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-08-39",
+      "id": "lorcana-2027-01-08-33",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-08",
@@ -46077,7 +45929,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-08-40",
+      "id": "lorcana-2027-01-08-34",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-08",
@@ -46095,7 +45947,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-08-41",
+      "id": "lorcana-2027-01-08-35",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-08",
@@ -46124,7 +45976,7 @@
       "prefecture": "大阪府",
       "address": "大阪府大阪市福島区吉野３丁目１７−２３",
       "capacity": 256,
-      "entrant_count": 0,
+      "entrant_count": 1,
       "entry_fee": "500円",
       "regulation": null,
       "distance": null,
@@ -46259,7 +46111,7 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
       "capacity": 128,
-      "entrant_count": 14,
+      "entrant_count": 15,
       "entry_fee": "1500円",
       "regulation": null,
       "distance": null,
@@ -46308,7 +46160,7 @@
       "source_url": "https://tonamel.com/competition/fSo4f"
     },
     {
-      "id": "lorcana-2027-01-09-42",
+      "id": "lorcana-2027-01-09-36",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-09",
@@ -46326,7 +46178,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-09-43",
+      "id": "lorcana-2027-01-09-37",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-09",
@@ -46450,7 +46302,7 @@
       "prefecture": "大阪府",
       "address": "〒542-0086 大阪府大阪市中央区西心斎橋２丁目１０−３２ 3F",
       "capacity": 64,
-      "entrant_count": 54,
+      "entrant_count": 57,
       "entry_fee": "1000円",
       "regulation": null,
       "distance": null,
@@ -46459,7 +46311,7 @@
       "source_url": "https://tonamel.com/competition/TwBmb"
     },
     {
-      "id": "lorcana-2027-01-10-44",
+      "id": "lorcana-2027-01-10-38",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-10",
@@ -46583,11 +46435,11 @@
       "prefecture": "大阪府",
       "address": "大阪府東大阪市長堂１丁目２−１ A+FUSEビル ３階 ",
       "capacity": 128,
-      "entrant_count": 119,
+      "entrant_count": 128,
       "entry_fee": "1000円",
       "regulation": null,
       "distance": null,
-      "full": false,
+      "full": true,
       "cancelled": false,
       "source_url": "https://tonamel.com/competition/MZm7i"
     },
@@ -46632,7 +46484,7 @@
       "source_url": "https://tonamel.com/competition/zIF8l"
     },
     {
-      "id": "lorcana-2027-01-11-45",
+      "id": "lorcana-2027-01-11-39",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-11",
@@ -46650,7 +46502,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-11-46",
+      "id": "lorcana-2027-01-11-40",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-11",
@@ -46688,7 +46540,7 @@
       "source_url": "https://tonamel.com/competition/JjlDz"
     },
     {
-      "id": "lorcana-2027-01-11-47",
+      "id": "lorcana-2027-01-11-41",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-11",
@@ -46706,7 +46558,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-11-48",
+      "id": "lorcana-2027-01-11-42",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-11",
@@ -46762,7 +46614,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-12-49",
+      "id": "lorcana-2027-01-12-43",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-12",
@@ -46780,7 +46632,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-12-50",
+      "id": "lorcana-2027-01-12-44",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-12",
@@ -46817,7 +46669,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-13-51",
+      "id": "lorcana-2027-01-13-45",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-13",
@@ -46854,7 +46706,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-14-52",
+      "id": "lorcana-2027-01-14-46",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-14",
@@ -46948,7 +46800,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-16-53",
+      "id": "lorcana-2027-01-16-47",
       "game": "lorcana",
       "event_name": "スペシャルトーナメント（ハイペリアシティ シーズン）",
       "date": "2027-01-16",
@@ -46986,7 +46838,7 @@
       "source_url": "https://tonamel.com/competition/oUs0S"
     },
     {
-      "id": "lorcana-2027-01-16-54",
+      "id": "lorcana-2027-01-16-48",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-16",
@@ -47004,7 +46856,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-16-55",
+      "id": "lorcana-2027-01-16-49",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-16",
@@ -47022,7 +46874,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-16-56",
+      "id": "lorcana-2027-01-16-50",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-16",
@@ -47137,7 +46989,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-17-57",
+      "id": "lorcana-2027-01-17-51",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-17",
@@ -47195,7 +47047,7 @@
       "source_url": "https://tonamel.com/competition/M1wcE"
     },
     {
-      "id": "lorcana-2027-01-17-58",
+      "id": "lorcana-2027-01-17-52",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-17",
@@ -47213,7 +47065,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-17-59",
+      "id": "lorcana-2027-01-17-53",
       "game": "lorcana",
       "event_name": "特別ルール大会（ハイペリアシティ シーズン）",
       "date": "2027-01-17",
@@ -47231,7 +47083,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-18-60",
+      "id": "lorcana-2027-01-18-54",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-18",
@@ -47249,7 +47101,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-18-61",
+      "id": "lorcana-2027-01-18-55",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-18",
@@ -47267,7 +47119,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-18-62",
+      "id": "lorcana-2027-01-18-56",
       "game": "lorcana",
       "event_name": "コンセプトデッキパーティー（ハイペリアシティ シーズン）",
       "date": "2027-01-18",
@@ -47285,7 +47137,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-19-63",
+      "id": "lorcana-2027-01-19-57",
       "game": "lorcana",
       "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
       "date": "2027-01-19",
@@ -47303,7 +47155,7 @@
       "source": "official"
     },
     {
-      "id": "lorcana-2027-01-19-64",
+      "id": "lorcana-2027-01-19-58",
       "game": "lorcana",
       "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
       "date": "2027-01-19",
@@ -47314,6 +47166,96 @@
       "address": "大阪府大阪市中央区東心斎橋1丁目13-11クイント心斎橋ビル6F",
       "capacity": 8,
       "entry_fee": "1000円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source": "official"
+    },
+    {
+      "id": "lorcana-2027-01-21-59",
+      "game": "lorcana",
+      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
+      "date": "2027-01-21",
+      "start_time": "19:00",
+      "end_time": null,
+      "shop_name": "TCG/ボードゲームCafe＆BarTOM 大阪堺本店",
+      "prefecture": "大阪府",
+      "address": "大阪府堺市堺区戎之町東3-1-9オクムラビル　2F",
+      "capacity": 8,
+      "entry_fee": "無料",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source": "official"
+    },
+    {
+      "id": "lorcana-2027-01-22-60",
+      "game": "lorcana",
+      "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
+      "date": "2027-01-22",
+      "start_time": "18:00",
+      "end_time": null,
+      "shop_name": "ドラゴンスター日本橋３号店",
+      "prefecture": "大阪府",
+      "address": "大阪府大阪市浪速区敷津東2丁目1-5",
+      "capacity": 8,
+      "entry_fee": "200円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source": "official"
+    },
+    {
+      "id": "lorcana-2027-01-22-61",
+      "game": "lorcana",
+      "event_name": "ロルカナ ショップ大会（ハイペリアシティ シーズン）",
+      "date": "2027-01-22",
+      "start_time": "18:30",
+      "end_time": null,
+      "shop_name": "ジュークボックス",
+      "prefecture": "大阪府",
+      "address": "大阪府堺市北区 長曽根町735-3新金岡ビル3F",
+      "capacity": 8,
+      "entry_fee": "200円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source": "official"
+    },
+    {
+      "id": "lorcana-2027-01-22-62",
+      "game": "lorcana",
+      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
+      "date": "2027-01-22",
+      "start_time": "19:00",
+      "end_time": null,
+      "shop_name": "カードショップキャット 桃谷店",
+      "prefecture": "大阪府",
+      "address": "大阪府大阪市天王寺区堂ヶ芝1-5-1阪奈ビル101",
+      "capacity": 8,
+      "entry_fee": "100円",
+      "regulation": null,
+      "distance": null,
+      "full": false,
+      "cancelled": false,
+      "source": "official"
+    },
+    {
+      "id": "lorcana-2027-01-22-63",
+      "game": "lorcana",
+      "event_name": "ロルカナ交流会（ハイペリアシティ シーズン）",
+      "date": "2027-01-22",
+      "start_time": "20:00",
+      "end_time": null,
+      "shop_name": "アノアデザイン",
+      "prefecture": "大阪府",
+      "address": "大阪府和泉市府中町1-9-1 2階",
+      "capacity": 8,
+      "entry_fee": "600円",
       "regulation": null,
       "distance": null,
       "full": false,
@@ -47412,7 +47354,7 @@
       "prefecture": "大阪府",
       "address": "〒542-0075 大阪府大阪市中央区難波千日前１３−１３ 難波KHビル",
       "capacity": 64,
-      "entrant_count": 75,
+      "entrant_count": 76,
       "entry_fee": "1500円",
       "regulation": null,
       "distance": null,
